@@ -7,8 +7,8 @@
 
 ## 独自機能一覧
 * 機能の追加
-  * [限定公開機能]([Features]%20LimitedToot.md)
-  * [引用ブースト機能]([Features]%20Quote.md)
+  * [限定公開機能]([Features]-LimitedToot.md)
+  * [引用ブースト機能]([Features]-Quote.md)
 
 * 機能の拡張
-  * [タグタイムライン＋]([Extends]%20TagTimeline+.md)
+  * [タグタイムライン＋]([Extends]-TagTimelinePlus.md)
