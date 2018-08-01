@@ -1,3 +1,6 @@
+![](./assets/logo.svg)
+
+
 こちらは [板橋丼(Itabashi-don)](https://itabashi.0j0.jp) の情報共有ページです。
 
 詳しくはメニューからお選びください。
@@ -14,6 +17,7 @@
 
 ## ページ一覧
 * [Home](./)
+* [Branches](./Branches)
 * [Features](./Features)
   * [[Features] LimitedToot](./[Features]%20LimitedToot)
   * [[Features] Quote](./[Features]%20Quote)
