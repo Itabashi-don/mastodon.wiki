@@ -1,4 +1,4 @@
-![](./assets/logo.svg)
+![](./assets/logo.png)
 
 
 こちらは [板橋丼(Itabashi-don)](https://itabashi.0j0.jp) の情報共有ページです。
