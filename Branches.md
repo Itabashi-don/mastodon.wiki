@@ -14,3 +14,4 @@
 * 機能拡張ブランチ(`extend`族)
   * 板橋丼専用仕様([extend/Itabashi-don](./../tree/extend/Itabashi-don))
   * タグタイムライン＋([extend/tagTimelinePlus](./../tree/extend/tagTimelinePlus))
+  * キー割り当て拡張([extend/keyBindingForTooting](./../tree/extend/keyBindingForTooting))
