@@ -23,6 +23,6 @@
   * [[Features] LimitedToot](./[Features]%20LimitedToot)
   * [[Features] Quote](./[Features]%20Quote)
   * [[Extends] TagTimeline+](./[Extends]%20TagTimeline+)
-  * [[Extends] KeyBindingForTooting](./[Extends]%20KeyBindingForTooting)
+  * [[Extends] KeyBinding](./[Extends]%20KeyBinding)
 * Notes
   * [[Notes] How to Update](./[Notes]%20How%20to%20Update)

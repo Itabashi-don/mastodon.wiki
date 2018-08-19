@@ -12,3 +12,4 @@
 
 * 機能の拡張
   * [タグタイムライン＋](./[Extends]%20TagTimeline+)
+  * [キー割り当て拡張](./[Extends]%20KeyBinding)

@@ -7,4 +7,4 @@
 
 
 ## モジュールのブランチ
-[extend/keyBindingForTooting](./../tree/extend/keyBindingForTooting)
+[extend/keyBinding](./../tree/extend/keyBinding)
