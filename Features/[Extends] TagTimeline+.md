@@ -7,4 +7,5 @@
 
 
 ## モジュールのブランチ
-[extend/tagTimelinePlus](./../tree/extend/tagTimelinePlus)
+* [v2.5.0](./../tree/extend/tagTimelinePlus@2.5.0)
+* [v2.4.4](./../tree/extend/tagTimelinePlus@2.4.4)

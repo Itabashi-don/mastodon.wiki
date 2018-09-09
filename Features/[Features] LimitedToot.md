@@ -9,4 +9,5 @@ Mastodonの公開範囲に`limited`(限定公開)を追加します。
 
 
 ## モジュールのブランチ
-[feature/limitedToot](./../tree/feature/limitedToot)
+* [v2.5.0](./../tree/feature/limitedToot@2.5.0)
+* [v2.4.4](./../tree/feature/limitedToot@2.4.4)

@@ -11,5 +11,6 @@
   * [引用ブースト機能](./[Features]%20Quote)
 
 * 機能の拡張
+  * [板橋丼専用仕様](./[Extends]%20Itabashi-don)
   * [タグタイムライン＋](./[Extends]%20TagTimeline+)
   * [キー割り当て拡張](./[Extends]%20KeyBinding)
