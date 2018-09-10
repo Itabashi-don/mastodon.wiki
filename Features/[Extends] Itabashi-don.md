@@ -11,6 +11,7 @@
   * デフォルト背景画像の変更
   * 通知音の変更
 * [運営からのお知らせ]タブの追加
+* [Google+ Theme for Mastodon](https://github.com/GenbuProject/GPlusTheme-for-Mastodon)の導入
 
 
 ## モジュールのブランチ
