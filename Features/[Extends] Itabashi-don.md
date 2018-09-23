@@ -12,6 +12,7 @@
   * 通知音の変更
 * [運営からのお知らせ]タブの追加
 * [Google+ Theme for Mastodon](https://github.com/GenbuProject/GPlusTheme-for-Mastodon)の導入
+* [/api/v1/instance](https://itabashi.0j0.jp/api/v1/instance)の拡張
 
 
 ## モジュールのブランチ
