@@ -9,10 +9,10 @@
 * リソース差し替え
   * サーバーアイコンの変更
   * デフォルト背景画像の変更
-  * 通知音の変更
+  * 通知音の変更 (`v2.5.0`～)
 * [運営からのお知らせ]タブの追加
-* [Google+ Theme for Mastodon](https://github.com/GenbuProject/GPlusTheme-for-Mastodon)の導入
-* [/api/v1/instance](https://itabashi.0j0.jp/api/v1/instance)の拡張
+* [Google+ Theme for Mastodon](https://github.com/GenbuProject/GPlusTheme-for-Mastodon)の導入 (`v2.5.0`～)
+* [/api/v1/instance](https://itabashi.0j0.jp/api/v1/instance)の拡張 (`v2.5.0`～)
 
 
 ## モジュールのブランチ
