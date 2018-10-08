@@ -16,5 +16,6 @@
 
 
 ## モジュールのブランチ
+* [v2.5.1](./../tree/extend/Itabashi-don@2.5.1)
 * [v2.5.0](./../tree/extend/Itabashi-don@2.5.0)
 * [v2.4.4](./../tree/extend/Itabashi-don@2.4.4)

@@ -16,5 +16,6 @@ Mastodonに引用ブースト機能を実装します。
 
 
 ## モジュールのブランチ
+* [v2.5.1](./../tree/feature/quote@2.5.1)
 * [v2.5.0](./../tree/feature/quote@2.5.0)
 * [v2.4.4](./../tree/feature/quote@2.4.4)
