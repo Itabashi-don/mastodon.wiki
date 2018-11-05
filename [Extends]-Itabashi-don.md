@@ -12,6 +12,7 @@
   * 通知音の変更 (`v2.5.0`～)
 * [運営からのお知らせ]タブの追加
 * [Google+ Theme for Mastodon](https://github.com/GenbuProject/GPlusTheme-for-Mastodon)の導入 (`v2.5.0`～)
+  * Google FontにおけるCSP制約の回避(`v2.6.1`〜)
 * [/api/v1/instance](https://itabashi.0j0.jp/api/v1/instance)の拡張 (`v2.5.0`～)
 
 
