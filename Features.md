@@ -7,7 +7,8 @@
 
 ## 独自機能一覧
 * 機能の追加
-  * [限定公開機能](./[Features]%20LimitedToot)
+  * [限定公開機能（旧）](./[Features]%20LimitedToot)
+  * [限定公開機能（新）](./[Features]%20UnleakableToot)
   * [引用ブースト機能](./[Features]%20Quote)
 
 * 機能の拡張

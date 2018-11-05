@@ -11,7 +11,7 @@
 |:---------|:---------|
 | インスタンス名 | 板橋丼(Itabashi-don) |
 | インスタンス管理者 | [@ReSinnRinn](https://itabashi.0j0.jp/@ReSinnRinn)<Br />[@ProgrammerGenboo](https://itabashi.0j0.jp/@ProgrammerGenboo) |
-| Mastodonバージョン | v2.5.2 (2018/10/12現在) |
+| Mastodonバージョン | v2.6.1 (2018/11/05現在) |
 | Mastodonレポジトリ | https://github.com/Itabashi-don/mastodon |
 
 
@@ -22,6 +22,7 @@
 * [Branches](./Branches)
 * [Features](./Features)
   * [[Features] LimitedToot](./[Features]%20LimitedToot)
+  * [[Features] UnleakableToot](./[Features]%20UnleakableToot)
   * [[Features] Quote](./[Features]%20Quote)
   * [[Extends] Itabashi-don](./[Extends]%20Itabashi-don)
   * [[Extends] TagTimeline+](./[Extends]%20TagTimeline+)
