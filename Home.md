@@ -18,6 +18,7 @@
 ## ページ一覧
 * [Home](./)
 * [Meaning](./Meaning)
+* [Member](./Member)
 * [Branches](./Branches)
 * [Features](./Features)
   * [[Features] LimitedToot](./[Features]%20LimitedToot)
@@ -27,5 +28,3 @@
   * [[Extends] KeyBinding](./[Extends]%20KeyBinding)
 * Notes
   * [[Notes] How to Update](./[Notes]%20How%20to%20Update)
-* About
-  * [[About] Member](./[About]%20Member)
