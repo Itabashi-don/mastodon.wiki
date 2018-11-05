@@ -18,7 +18,7 @@
 ## ページ一覧
 * [Home](./)
 * [Meaning](./Meaning)
-* [Member](./Member)
+* [Members](./Members)
 * [Branches](./Branches)
 * [Features](./Features)
   * [[Features] LimitedToot](./[Features]%20LimitedToot)
