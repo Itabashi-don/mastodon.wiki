@@ -3,7 +3,7 @@
 
 ## 立ち上げに携わった人
 
-<Img Alt="" Src="https://media.n-sr.org/accounts/avatars/000/000/001/original/a3dbc4defb58667c.jpg" Width="200" />
+<Img Alt="" Src="https://media.n-sr.org/accounts/avatars/000/000/001/original/d5c8ea2262ff6da2.jpeg" Width="200" />
 
 ### [Яё Sinn Rinn](https://itabashi.0j0.jp/@ReSinnRinn)
 当インスタンス運営者。主にサーバー設定を担当している。その他にサーバー稼働費や大幅なデプロイなどハードウェア面をカバーしている。<Br />
