@@ -7,6 +7,7 @@
 
 
 ## モジュールのブランチ
+* [v2.8.1](./../tree/extend/keyBinding@2.8.1)
 * [v2.7.1](./../tree/extend/keyBinding@2.7.1)
 * [v2.6.4](./../tree/extend/keyBinding@2.6.4)
 * [v2.6.1](./../tree/extend/keyBinding@2.6.1)

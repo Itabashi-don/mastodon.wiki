@@ -10,9 +10,9 @@
 | 項目 | 値 |
 |:---------|:---------|
 | インスタンス名 | 板橋丼(Itabashi-don) |
-| インスタンス管理者 | [@ReSinnRinn](https://itabashi.0j0.jp/@ReSinnRinn)<Br />[@ProgrammerGenboo](https://itabashi.0j0.jp/@ProgrammerGenboo) |
+| インスタンス管理者 | [@ReSinnRinn](https://itabashi.0j0.jp/@ReSinnRinn)<br />[@ProgrammerGenboo](https://itabashi.0j0.jp/@ProgrammerGenboo) |
 | インスタンス設立日時 | 2018/03/16 15:48:59 (GMT+09:00) |
-| Mastodonバージョン | v2.7.1 (2019/03/16現在) |
+| Mastodonバージョン | v2.8.2 (2019/05/19現在) |
 | Mastodonレポジトリ | https://github.com/Itabashi-don/mastodon |
 
 
