@@ -9,6 +9,7 @@ Mastodonの公開範囲に`unleakable`(限定公開)を追加します。
 
 
 ## モジュールのブランチ
+* [v3.1.4](./../tree/feature/unleakableToot@3.1.4)
 * [v2.9.2](./../tree/feature/unleakableToot@2.9.2)
 * [v2.8.1](./../tree/feature/unleakableToot@2.8.1)
 * [v2.7.1](./../tree/feature/unleakableToot@2.7.1)
